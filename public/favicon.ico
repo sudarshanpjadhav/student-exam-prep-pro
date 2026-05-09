@@ -1,0 +1,65 @@
+```markdown
+# StudentExamPrepPro
+
+A premium exam preparation tool for college students in India.
+
+## Features
+
+-   Practice exams for various subjects
+-   Detailed performance analysis
+-   Personalized study recommendations
+-   Clean and responsive UI
+
+## Tech Stack
+
+-   React
+-   Vite
+-   Tailwind CSS
+
+## Prerequisites
+
+-   Node.js (v18 or higher)
+-   npm (v8 or higher)
+
+## Installation
+
+```bash
+npm install
+```
+
+## How to Run Locally
+
+```bash
+npm run dev
+```
+
+## Environment Variables
+
+1.  Copy `.env.example` to `.env`
+2.  Add your own API keys.
+
+```
+GROQ_API_KEY=YOUR_GROQ_API_KEY_HERE
+OPENAI_API_KEY=YOUR_OPENAI_API_KEY_HERE
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE
+```
+
+## How to Add Your Own API Key
+
+1.  Sign up for an account on the respective platform (Groq, OpenAI, Gemini).
+2.  Navigate to the API key settings in your account.
+3.  Generate a new API key.
+4.  Copy the API key and paste it into your `.env` file.
+
+## Favicon
+
+To add a favicon to your project:
+
+1.  **Create a favicon:** You can use online tools like [Favicon.io](https://favicon.io/) or [RealFaviconGenerator](https://realfavicongenerator.net/) to create a favicon from an image.  These tools will generate the `.ico` file and the necessary HTML tags.
+2.  **Place the favicon:** Put the `favicon.ico` file in the `public` directory of your project.
+3.  **Add HTML tags:**  The favicon generators will also provide HTML tags to include in your `index.html` file.  These tags will ensure the favicon is displayed correctly on different devices and browsers.  An example tag is: `<link rel="icon" href="/favicon.ico" />`
+
+## License
+
+MIT
+```

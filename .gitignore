@@ -1,0 +1,97 @@
+```gitignore
+# General
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+node_modules
+dist
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# IDE and OS generated files
+.idea
+.vscode
+*.tmproj
+*.sublime*
+*.iml
+
+# Package managers
+yarn-error.log
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Temporary files
+tmp
+temp
+*.tmp
+
+# System files
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Dependency directories (if you have any)
+/jspm_packages
+/bower_components
+
+# Logs and temp files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Editor backups
+*~
+\#*\#
+
+# OS generated files
+.DS_Store
+
+# Netlify specific
+.netlify
+
+# Vercel specific
+.vercel
+
+# Next.js specific (if applicable, even if not using Next.js, it's a good practice)
+.next
+
+# Cache Directories
+.cache
+
+# Build Artifacts
+build/
+
+# Compiled source
+*.pyc
+*.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Ignore coverage reports
+/coverage
+
+# Ignore static analysis results
+/sonar
+
+# Compiled files
+*.o
+*.ko
+*.so
+*.a
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Node.js specific
+/node_modules/*/.bin
+```

@@ -1,0 +1,46 @@
+```css
+/* Import Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS variables */
+:root {
+  /* Color scheme */
+  --primary-color: #3498db;
+  --secondary-color: #2ecc71;
+  --background-color: #f9f9f9;
+  --text-color: #333;
+
+  /* Font family */
+  --font-family: 'Open Sans', sans-serif;
+
+  /* Font sizes */
+  --font-size-lg: 24px;
+  --font-size-md: 18px;
+  --font-size-sm: 14px;
+}
+
+/* Custom styles for the app */
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  line-height: 1.5;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+/* Add your own API keys here */
+/* 
+  Replace 'YOUR_API_KEY_HERE' with your actual API keys from 
+  Groq (GROQ_API_KEY), OpenAI (OPENAI_API_KEY), Gemini (GEMINI_API_KEY)
+*/
+/* .api-key {
+  display: none;
+} */
+
+/* Hide API keys in production */
+/* .api-key {
+  display: none;
+} */
+```
